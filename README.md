@@ -1,6 +1,13 @@
 # Foodie — Zomato-Inspired Food Ordering Clone
 
 A responsive food discovery and ordering web app built using **HTML5, CSS3 and vanilla JavaScript**.
+## ✨ Key Features
+* **Restaurant Discovery:** Browse curated restaurant listings with ratings, delivery times, and cuisine tags.
+* **Smart Search & Filters:** Quickly find dishes or filter spots by rating, cost, pure veg, or delivery speed.
+* **Interactive Menu & Cart:** Add items to your cart, customize quantities, and review order totals in real time.
+* **Dining & Nightlife Sections:** Dedicated views for ordering in, dining out, and exploring nightlife spots.
+* **Responsive Design:** Clean, mobile-first interface that looks great on both desktop and mobile screens.
+
 
 > Educational portfolio project. It is inspired by common food-delivery UI patterns and is not affiliated with or a reproduction of Zomato's proprietary code/assets.
 
